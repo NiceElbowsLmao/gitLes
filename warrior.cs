@@ -42,9 +42,6 @@ public class Warrior
         {
             return Leven = false;
         }
-        else
-        {
             return Leven = true;
-        }
     }
 }

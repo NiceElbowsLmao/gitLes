@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj": {}
+    "c:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj": {}
   },
   "projects": {
-    "C:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj": {
+    "c:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj",
+        "projectUniqueName": "c:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj",
         "projectName": "gitLes",
-        "projectPath": "C:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj",
+        "projectPath": "c:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\gitLes.csproj",
         "packagesPath": "C:\\Users\\milan\\.nuget\\packages\\",
-        "outputPath": "C:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\obj\\",
+        "outputPath": "c:\\.S T U F F\\hbo\\ICT1.2\\week 1 p2\\gitLes\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

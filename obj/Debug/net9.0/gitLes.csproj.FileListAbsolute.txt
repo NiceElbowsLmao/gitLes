@@ -1,0 +1,15 @@
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\bin\Debug\net9.0\gitLes.exe
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\bin\Debug\net9.0\gitLes.deps.json
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\bin\Debug\net9.0\gitLes.runtimeconfig.json
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\bin\Debug\net9.0\gitLes.dll
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\bin\Debug\net9.0\gitLes.pdb
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.GeneratedMSBuildEditorConfig.editorconfig
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.AssemblyInfoInputs.cache
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.AssemblyInfo.cs
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.csproj.CoreCompileInputs.cache
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.sourcelink.json
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.dll
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\refint\gitLes.dll
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.pdb
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\gitLes.genruntimeconfig.cache
+c:\.S T U F F\hbo\ICT1.2\week 1 p2\gitLes\obj\Debug\net9.0\ref\gitLes.dll
