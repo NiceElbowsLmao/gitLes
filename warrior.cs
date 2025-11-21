@@ -10,6 +10,7 @@ public class Warrior
     public required string Naam {get; set;}
     public int Hp {get; set;}
     public int Kracht {get; set;}
+    public bool Leven {get; private set;}
 
     public int TakeDamage(int damage)
     {
@@ -33,5 +34,17 @@ public class Warrior
         }
 
         return Hp = healedHp;
+    }
+
+    public bool IsAlive()
+    {
+        if (Hp <= 0)
+        {
+            return Leven = false;
+        }
+        else
+        {
+            return Leven = true;
+        }
     }
 }
