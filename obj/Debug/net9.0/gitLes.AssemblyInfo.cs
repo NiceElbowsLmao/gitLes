@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gitLes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6c09756eeac1425742a382b7782acd872970879")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8eb4f7720546d5afb4488b58953bbf2b1536a53e")]
 [assembly: System.Reflection.AssemblyProductAttribute("gitLes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gitLes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
